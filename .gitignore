@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+*.pdf
+
+# Model checkpoints and training outputs
+checkpoints/
+samples/
+*.pth
+*.pt
